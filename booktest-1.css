@@ -1,0 +1,385 @@
+/* 全体の設定 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
+  background-color: #faf9f5;
+  color: #403d36;
+  line-height: 1.9;
+}
+
+/* ヘッダー */
+.header {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #faf9f5;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  color: #53604b;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.header nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #625e54;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.header nav a:hover {
+  color: #a17d55;
+}
+
+/* メインビジュアル */
+.hero {
+  min-height: 480px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(36, 48, 39, 0.78),
+      rgba(36, 48, 39, 0.25)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=85")
+    center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 70px 12%;
+  color: #ffffff;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.eyebrow {
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: #e5d5b9;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.6;
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 14px;
+  line-height: 2.2;
+  color: #f0eee8;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  padding: 10px 24px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: white;
+  color: #53604b;
+}
+
+/* 共通セクション */
+.section {
+  padding: 85px 8%;
+}
+
+.section-label {
+  font-family: Georgia, serif;
+  color: #9b8667;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+
+.section h2 {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* ABOUT */
+.about {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-text {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #777267;
+  line-height: 2.4;
+}
+
+/* BOOK COLLECTION */
+.books {
+  background-color: #f1f0e9;
+  text-align: center;
+}
+
+.section-description {
+  font-size: 13px;
+  color: #817d72;
+  margin-top: 12px;
+  margin-bottom: 45px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1150px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* 本のカード */
+.book-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(50, 45, 35, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(50, 45, 35, 0.12);
+}
+
+/* 本の表紙風デザイン */
+.book-cover {
+  height: 290px;
+  margin: 22px auto 0;
+  width: 76%;
+  max-width: 230px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 5px 6px 12px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.cover-number {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.cover-en {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.book-cover h3 {
+  font-size: 19px;
+  line-height: 1.7;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.cover-bottom,
+.cover-sub {
+  position: absolute;
+  bottom: 17px;
+  font-family: Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* 1冊目：宇宙 */
+.cover-space {
+  background:
+    radial-gradient(circle at 70% 25%, #a7c4c9 0 2px, transparent 3px),
+    radial-gradient(circle at 25% 60%, #d5b986 0 2px, transparent 3px),
+    linear-gradient(145deg, #152d45, #34546b 60%, #182c40);
+  color: #f5e9ce;
+}
+
+/* 2冊目：お菓子 */
+.cover-sweets {
+  background: linear-gradient(145deg, #f1d8c5, #e6c5ad 60%, #d9b39a);
+  color: #795a4d;
+}
+
+.cover-sweets .cover-en {
+  font-size: 27px;
+}
+
+/* 3冊目：食事と癒やし */
+.cover-makan {
+  background: linear-gradient(145deg, #536b56, #819477 60%, #455d49);
+  color: #f6f0dc;
+}
+
+/* 本の紹介文 */
+.book-info {
+  padding: 25px 24px 30px;
+}
+
+.book-category {
+  font-family: Georgia, serif;
+  color: #a38b68;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.book-info h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 13px;
+  line-height: 1.7;
+}
+
+.book-message {
+  color: #64725b;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+.book-description {
+  font-size: 12px;
+  line-height: 2.2;
+  color: #77746c;
+}
+
+/* フッター */
+.footer {
+  background-color: #39483c;
+  color: #e9e6dc;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.footer p:nth-child(2) {
+  font-size: 12px;
+  margin-bottom: 25px;
+  color: #d4d2c8;
+}
+
+.footer small {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  color: #c2c5b9;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 800px) {
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .book-cover {
+    height: 260px;
+  }
+
+  .section {
+    padding: 65px 6%;
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .header {
+    padding: 0 5%;
+    height: 65px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .header nav {
+    gap: 16px;
+  }
+
+  .header nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 55px 8%;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .section h2 {
+    font-size: 21px;
+  }
+
+  .book-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+
+  .book-cover {
+    height: 290px;
+    max-width: 230px;
+  }
+
+  .book-info {
+    padding: 24px;
+  }
+
+}
